@@ -1,0 +1,49 @@
+.App {
+  min-height: 100vh;
+}
+
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.nav-button {
+  background: linear-gradient(135deg, #1b3e6f, #2c5aa0);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(27, 62, 111, 0.3);
+  margin-top: 15px;
+}
+
+.nav-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(27, 62, 111, 0.4);
+}
+
+.manage-button {
+  background: linear-gradient(135deg, #1b3e6f, #2c5aa0);
+}
+
+.view-button {
+  background: linear-gradient(135deg, #2c5aa0, #1b3e6f);
+}
+
+@media (max-width: 768px) {
+  .members-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .nav-button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}

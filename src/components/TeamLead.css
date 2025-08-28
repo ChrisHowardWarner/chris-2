@@ -1,0 +1,175 @@
+.team-lead-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  border: 3px solid #1b3e6f;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-lead-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #1b3e6f, #2c5aa0);
+}
+
+.team-lead-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+.lead-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.lead-image-container {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.lead-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #1b3e6f;
+  transition: transform 0.3s ease;
+  box-shadow: 0 10px 30px rgba(27, 62, 111, 0.3);
+}
+
+.team-lead-card:hover .lead-image {
+  transform: scale(1.05);
+}
+
+.lead-badge {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: linear-gradient(135deg, #1b3e6f, #2c5aa0);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.lead-info {
+  flex: 1;
+}
+
+.lead-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #1b3e6f, #2c5aa0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.lead-role {
+  font-size: 1.3rem;
+  color: #1b3e6f;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.lead-bio {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.lead-contact {
+  display: flex;
+  gap: 15px;
+}
+
+.lead-contact .contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.lead-contact .contact-link.email {
+  background: #1b3e6f;
+  color: white;
+}
+
+.lead-contact .contact-link.email:hover {
+  background: #2c5aa0;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(27, 62, 111, 0.4);
+}
+
+.lead-contact .contact-link.linkedin {
+  background: #0077b5;
+  color: white;
+}
+
+.lead-contact .contact-link.linkedin:hover {
+  background: #006097;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 119, 181, 0.4);
+}
+
+.lead-contact .contact-link span {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .team-lead-card {
+    padding: 25px;
+  }
+  
+  .lead-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+  }
+  
+  .lead-image {
+    width: 140px;
+    height: 140px;
+  }
+  
+  .lead-name {
+    font-size: 2rem;
+  }
+  
+  .lead-role {
+    font-size: 1.1rem;
+  }
+  
+  .lead-bio {
+    font-size: 1rem;
+  }
+  
+  .lead-contact {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .lead-contact .contact-link {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,132 @@
+.team-member-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-member-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.member-image-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.member-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #1b3e6f;
+  transition: transform 0.3s ease;
+}
+
+.team-member-card:hover .member-image {
+  transform: scale(1.05);
+}
+
+.member-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.member-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.member-role {
+  font-size: 1rem;
+  color: #1b3e6f;
+  font-weight: 500;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.member-bio {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #666;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.member-contact {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 16px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.contact-link.email {
+  background: #1b3e6f;
+  color: white;
+}
+
+.contact-link.email:hover {
+  background: #2c5aa0;
+  transform: translateY(-2px);
+}
+
+.contact-link.linkedin {
+  background: #0077b5;
+  color: white;
+}
+
+.contact-link.linkedin:hover {
+  background: #006097;
+  transform: translateY(-2px);
+}
+
+.contact-link span {
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .team-member-card {
+    padding: 20px;
+  }
+  
+  .member-image {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .member-name {
+    font-size: 1.3rem;
+  }
+  
+  .member-contact {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .contact-link {
+    width: 100%;
+    justify-content: center;
+  }
+}
