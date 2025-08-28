@@ -26,6 +26,10 @@ const TeamLead = ({ name, role, image, bio, email, linkedin }) => {
             </a>
             <a href={linkedin} target="_blank" rel="noopener noreferrer" className="contact-link linkedin">
               <span>💼</span> LinkedIn
+            </a><a href={Instagram} target="_blank" rel="noopener noreferrer" className="contact-link linkedin">
+              <span>💼</span> Instagram
+            </a><a href={Facebook} target="_blank" rel="noopener noreferrer" className="contact-link linkedin">
+              <span>💼</span> Facebook
             </a>
           </div>
         </div>
